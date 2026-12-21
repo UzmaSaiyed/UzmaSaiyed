@@ -5,7 +5,7 @@
 I’m pursuing an M.Sc. in Artificial Intelligence at St. Xavier’s College in Ahmedabad, India. I build AI assistants and write tests for the moments when they should ask for help, check a source or say “I don’t know.”
 
 **My toolkit**  
-`Python` `SQL` `PyTorch` `LangGraph` `FastAPI` `PostgreSQL` `Docker` `AWS`
+`Python` `SQL` `RAG` `LangGraph` `FastAPI` `MCP` `Docker` `AWS`
 
 ## Featured projects
 
